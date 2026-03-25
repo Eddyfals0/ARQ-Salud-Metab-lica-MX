@@ -66,4 +66,4 @@ La aplicación utiliza variables territoriales para calcular el riesgo metabóli
 ---
 
 ## 👥 Equipo
-Desarrollado por el **Equipo Capibaras** para la materia de **Computabilidad**.
+Desarrollado para la materia de **Computabilidad**.
